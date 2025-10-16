@@ -1,0 +1,5 @@
+{
+  "name": "Binance K-line Data Fetcher",
+  "description": "A web application to fetch historical K-line (candlestick) data from the Binance API for a specified trading pair and time range, and download it as a CSV file.",
+  "requestFramePermissions": []
+}
